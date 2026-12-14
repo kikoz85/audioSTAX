@@ -29,7 +29,7 @@ AudioSTAX takes a folder of recordings, songs or videos and gives you back files
 ### What it does
 
 - **Batch conversion** to WAV (16/24/32-bit float), FLAC, MP3 (CBR/VBR), AAC (.m4a), Opus and OGG Vorbis — from almost any audio format and from the soundtrack of MP4, MOV, MKV, WebM and AVI videos.
-- **Loudness normalization in LUFS** (EBU R128 / ITU-R BS.1770), two-pass: one precise gain correction that keeps your dynamics, with a true-peak ceiling. Presets for **podcasts (−16)**, **streaming (−14)** and **broadcast (−23)**, or your own values.
+- **Loudness normalization in LUFS** (EBU R128 / ITU-R BS.1770), two-pass: one precise gain correction that keeps your dynamics, with a true-peak ceiling that is checked on the saved file: if an MP3/AAC/Opus/OGG encoder pushes the peaks over it, the file is encoded again just as much lower as needed. Presets for **podcasts (−16)**, **streaming (−14)** and **broadcast (−23)**, or your own values.
 - **Speech cleanup for whole batches**: AI noise reduction (DeepFilterNet) for fans, traffic and noisy rooms, a light mode for faint hiss, automatic removal of 50/60 Hz mains hum, and a leveler that evens out quiet and loud voices.
 - **Subtitles and transcripts** with Whisper, written next to every converted file: SRT and VTT for players and YouTube, TXT for show notes, JSON with word timings. Language detected automatically.
 - **Apple AudioToolbox AAC** on macOS: Apple's own encoder, excellent quality with almost no CPU.
@@ -112,7 +112,7 @@ AudioSTAX prende una cartella di registrazioni, brani o video e te li restituisc
 ### Cosa fa
 
 - **Conversione batch** in WAV (16/24/32-bit float), FLAC, MP3 (CBR/VBR), AAC (.m4a), Opus e OGG Vorbis — da quasi ogni formato audio e dalla colonna sonora di video MP4, MOV, MKV, WebM e AVI.
-- **Normalizzazione della loudness in LUFS** (EBU R128 / ITU-R BS.1770) a due passaggi: una sola correzione di guadagno precisa che conserva la dinamica, con tetto true peak. Preset per **podcast (−16)**, **streaming (−14)** e **broadcast (−23)**, oppure valori tuoi.
+- **Normalizzazione della loudness in LUFS** (EBU R128 / ITU-R BS.1770) a due passaggi: una sola correzione di guadagno precisa che conserva la dinamica, con tetto true peak controllato sul file salvato: se l'encoder MP3/AAC/Opus/OGG rialza i picchi oltre il tetto, il file viene ricodificato abbassandolo di quanto serve. Preset per **podcast (−16)**, **streaming (−14)** e **broadcast (−23)**, oppure valori tuoi.
 - **Pulizia della voce su interi batch**: riduzione del rumore con AI (DeepFilterNet) per ventole, traffico e stanze rumorose, una modalità leggera per il fruscio, rimozione automatica del ronzio di rete a 50/60 Hz e uniforma voci che pareggia voci basse e alte.
 - **Sottotitoli e trascrizioni** con Whisper, scritti accanto a ogni file convertito: SRT e VTT per player e YouTube, TXT per le note dell'episodio, JSON con i tempi di ogni parola. Lingua riconosciuta in automatico.
 - **AAC Apple AudioToolbox** su macOS: l'encoder di Apple, qualità eccellente con la CPU quasi a riposo.
